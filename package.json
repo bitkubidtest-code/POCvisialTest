@@ -1,0 +1,17 @@
+{
+  "name": "argos-poc",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@argos-ci/cli": "^3.2.1",
+    "@argos-ci/playwright": "^6.3.1",
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.10.1"
+  }
+}
